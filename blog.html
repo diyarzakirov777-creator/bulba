@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru" class="has-navbar-fixed-top">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Блог и Продукты - Корпоративный Сайт</title>
+    <meta name="description" content="Наши последние новости, статьи и обновления продуктов.">
+    
+    <meta property="og:title" content="Блог и Продукты - Корпоративный Сайт">
+    <meta property="og:description" content="Наши последние новости, статьи и обновления продуктов.">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.0/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <nav class="navbar is-fixed-top is-light" role="navigation" aria-label="main navigation">
+        <div class="container">
+            <div class="navbar-brand">
+                <a class="navbar-item" href="index.html">
+                   
+                </a>
+                <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="mainNavbar">
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                </a>
+            </div>
+            <div id="mainNavbar" class="navbar-menu">
+                <div class="navbar-start">
+                    <a class="navbar-item" href="index.html">Главная</a>
+                    <a class="navbar-item" href="about.html">О компании</a>
+                    <a class="navbar-item" href="team.html">Команда</a>
+                    <a class="navbar-item" href="blog.html">Блог/Продукты</a>
+                    <a class="navbar-item" href="contacts.html">Контакты</a>
+                </div>
+                <div class="navbar-end">
+                    <div class="navbar-item">
+                        <div class="buttons">
+                            <a class="button is-primary" href="contacts.html">
+                                <strong>Связаться</strong>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero is-primary">
+        <div class="hero-body">
+            <div class="container">
+                <p class="title is-2">
+                    Блог и Продукты
+                </p>
+                <p class="subtitle is-4">
+                    Наши последние обновления и инсайты.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="tabs is-centered is-toggle is-toggle-rounded" id="blog-filters">
+                    <ul>
+                        <li class="is-active" data-filter="all"><a>Все</a></li>
+                        <li data-filter="product"><a>Продукты</a></li>
+                        <li data-filter="news"><a>Новости</a></li>
+                        <li data-filter="case"><a>Кейсы</a></li>
+                    </ul>
+                </div>
+
+                <div class="columns is-multiline" id="blog-grid" style="padding-top: 2rem;">
+
+                    <div class="column is-one-third-desktop is-half-tablet blog-card" data-category="product">
+                        <div class="card">
+                            <div class="card-image">
+                                <figure class="image is-4by3">
+                                    <img src="https://i.pinimg.com/1200x/c8/cf/32/c8cf327298e6dfac175127dff8d890c8.jpg" alt="Новый Продукт X">
+                                </figure>
+                            </div>
+                            <div class="card-content">
+                                <span class="tag is-primary">Продукт</span>
+                                <p class="title is-4" style="margin-top: 1rem;">Новый Продукт X</p>
+                                <div class="content">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                    <br>
+                                    <time datetime="2025-11-13">13 Nov 2025</time>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="column is-one-third-desktop is-half-tablet blog-card" data-category="news">
+                        <div class="card">
+                            <div class="card-image">
+                                <figure class="image is-4by3">
+                                    <img src="https://i.pinimg.com/736x/9e/43/2a/9e432aca4d7b9d3025ef9ad01c509692.jpg" alt="Обновление Блога">
+                                </figure>
+                            </div>
+                            <div class="card-content">
+                                <span class="tag is-info">Новость</span>
+                                <p class="title is-4" style="margin-top: 1rem;">Мы на конференции TechCrunch</p>
+                                <div class="content">
+                                    Aenean ultricies, est nonblandit...
+                                    <br>
+                                    <time datetime="2025-11-12">12 Nov 2025</time>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="column is-one-third-desktop is-half-tablet blog-card" data-category="product">
+                        <div class="card">
+                            <div class="card-image">
+                                <figure class="image is-4by3">
+                                    <img src="https://i.pinimg.com/1200x/02/35/1c/02351cefefc3f40981acc33d70e078d3.jpg" alt="Сервис Y запущен">
+                                </figure>
+                            </div>
+                            <div class="card-content">
+                                <span class="tag is-primary">Продукт</span>
+                                <p class="title is-4" style="margin-top: 1rem;">Сервис Y запущен</p>
+                                <div class="content">
+                                    Suspendisse potenti. Praesent sagittis, justo ut...
+                                    <br>
+                                    <time datetime="2025-11-11">11 Nov 2025</time>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="column is-one-third-desktop is-half-tablet blog-card" data-category="case">
+                        <div class="card">
+                            <div class="card-image">
+                                <figure class="image is-4by3">
+                                    <img src="https://i.pinimg.com/1200x/df/57/b2/df57b2aa43f28cd56fe7d5186c6ccb40.jpg" alt="Кейс-стади">
+                                </figure>
+                            </div>
+                            <div class="card-content">
+                                <span class="tag is-success">Кейс</span>
+                                <p class="title is-4" style="margin-top: 1rem;">Кейс: Как мы увеличили ROI</p>
+                                <div class="content">
+                                    Nulla quis sem at nibh elementum imperdiet...
+                                    <br>
+                                    <time datetime="2025-11-10">10 Nov 2025</time>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="column is-one-third-desktop is-half-tablet blog-card" data-category="news">
+                        <div class="card">
+                            <div class="card-image">
+                                <figure class="image is-4by3">
+                                    <img src="https://i.pinimg.com/736x/2e/cd/c6/2ecdc6815426252c9a4e4838e8f3d787.jpg" alt="Новый офис">
+                                </figure>
+                            </div>
+                            <div class="card-content">
+                                <span class="tag is-info">Новость</span>
+                                <p class="title is-4" style="margin-top: 1rem;">Открытие нового офиса</p>
+                                <div class="content">
+                                    Duis sagittis ipsum. Praesent mauris.
+                                    <br>
+                                    <time datetime="2025-11-09">09 Nov 2025</time>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="column is-one-third-desktop is-half-tablet blog-card" data-category="product">
+                        <div class="card">
+                            <div class="card-image">
+                                <figure class="image is-4by3">
+                                    <img src="https://i.pinimg.com/736x/c7/01/e0/c701e0af10ac5226bb35dcf23f36eca3.jpg" alt="Обновление App">
+                                </figure>
+                            </div>
+                            <div class="card-content">
+                                <span class="tag is-primary">Продукт</span>
+                                <p class="title is-4" style="margin-top: 1rem;">Обновление App 2.0</p>
+                                <div class="content">
+                                    Mauris massa. Vestibulum lacinia arcu eget nulla.
+                                    <br>
+                                    <time datetime="2025-11-08">08 Nov 2025</time>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="content has-text-centered">
+                <p>
+                    &copy; 2025 TSC. Все права защищены.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

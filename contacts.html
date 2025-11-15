@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru" class="has-navbar-fixed-top">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Корпоративный Сайт</title>
+    <meta name="description" content="Свяжитесь с нами через форму обратной связи или по телефону.">
+    
+    <meta property="og:title" content="Контакты - Корпоративный Сайт">
+    <meta property="og:description" content="Свяжитесь с нами. Мы всегда рады помочь.">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.0/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <nav class="navbar is-fixed-top is-light" role="navigation" aria-label="main navigation">
+        <div class="container">
+            <div class="navbar-brand">
+                <a class="navbar-item" href="index.html">
+                    
+                </a>
+                <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="mainNavbar">
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                </a>
+            </div>
+            <div id="mainNavbar" class="navbar-menu">
+                <div class="navbar-start">
+                    <a class="navbar-item" href="index.html">Главная</a>
+                    <a class="navbar-item" href="about.html">О компании</a>
+                    <a class="navbar-item" href="team.html">Команда</a>
+                    <a class="navbar-item" href="blog.html">Блог/Продукты</a>
+                    <a class="navbar-item" href="contacts.html">Контакты</a>
+                </div>
+                <div class="navbar-end">
+                    <div class="navbar-item">
+                        <div class="buttons">
+                            <a class="button is-primary" href="contacts.html">
+                                <strong>Связаться</strong>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero is-primary">
+        <div class="hero-body">
+            <div class="container">
+                <p class="title is-2">
+                    Контакты
+                </p>
+                <p class="subtitle is-4">
+                    Мы всегда на связи.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="columns">
+                    
+                    <div class="column is-two-thirds">
+                        <h2 class="title is-3">Напишите нам</h2>
+                        <form id="contact-form" novalidate>
+                            
+                            <div class="field">
+                                <label class="label" for="name">Ваше имя</label>
+                                <div class="control has-icons-left">
+                                    <input class="input" type="text" id="name" placeholder="Иван Иванов" required>
+                                    <span class="icon is-small is-left">
+                                        <i class="fas fa-user"></i>
+                                    </span>
+                                </div>
+                                <p class="help is-danger is-hidden" id="name-error">Пожалуйста, введите ваше имя.</p>
+                            </div>
+
+                            <div class="field">
+                                <label class="label" for="email">Email</label>
+                                <div class="control has-icons-left">
+                                    <input class="input" type="email" id="email" placeholder="email@example.com" required>
+                                    <span class="icon is-small is-left">
+                                        <i class="fas fa-envelope"></i>
+                                    </span>
+                                </div>
+                                <p class="help is-danger is-hidden" id="email-error">Пожалуйста, введите корректный email.</p>
+                            </div>
+
+                            <div class="field">
+                                <label class="label" for="subject">Тема</label>
+                                <div class="control">
+                                    <input class="input" type="text" id="subject" placeholder="Тема сообщения" required>
+                                </div>
+                                <p class="help is-danger is-hidden" id="subject-error">Пожалуйста, укажите тему.</p>
+                            </div>
+
+                            <div class="field">
+                                <label class="label" for="message">Сообщение</label>
+                                <div class="control">
+                                    <textarea class="textarea" id="message" placeholder="Ваше сообщение..." required></textarea>
+                                </div>
+                                <p class="help is-danger is-hidden" id="message-error">Пожалуйста, введите ваше сообщение.</p>
+                            </div>
+
+                            <div class="field">
+                                <div class="control">
+                                    <button class="button is-primary is-large" type="submit">Отправить</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="column is-one-third">
+                        <h2 class="title is-3">Наша информация</h2>
+                        <div class="content">
+                            <p>
+                                <span class="icon-text">
+                                    <span class="icon"><i class="fas fa-map-marker-alt"></i></span>
+                                    <span><strong>Адрес:</strong><br>123456, Город, Улица, 1, <br>Офис 101</span>
+                                </span>
+                            </p>
+                            <p>
+                                <span class="icon-text">
+                                    <span class="icon"><i class="fas fa-phone"></i></span>
+                                    <span><strong>Телефон:</strong><br>+7 (123) 456-78-90</span>
+                                </span>
+                            </p>
+                            <p>
+                                <span class="icon-text">
+                                    <span class="icon"><i class="fas fa-envelope"></i></span>
+                                    <span><strong>Email:</strong><br>info@company.com</span>
+                                </span>
+                            </p>
+                            <p>
+                                <span class="icon-text">
+                                    <span class="icon"><i class="fas fa-clock"></i></span>
+                                    <span><strong>Часы работы:</strong><br>Пн-Пт: 9:00 - 18:00</span>
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section pt-0">
+            <div class="container">
+                <h2 class="title is-3 has-text-centered">Мы на карте</h2>
+                <div class="box" style="padding: 0; overflow: hidden; height: 450px;">
+                    <iframe 
+                        width="100%" 
+                        height="450" 
+                        frameborder="0" 
+                        scrolling="no" 
+                        marginheight="0" 
+                        marginwidth="0" 
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=37.5936%2C55.738%2C37.6336%2C55.758&layer=mapnik&marker=55.748%2C37.6136" 
+                        style="border: 0"
+                        aria-label="Карта расположения офиса">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="content has-text-centered">
+                <p>
+                    &copy; 2025 TSC. Все права защищены.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

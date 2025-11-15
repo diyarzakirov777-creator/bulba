@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru" class="has-navbar-fixed-top">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Команда - Корпоративный Сайт</title>
+    <meta name="description" content="Познакомьтесь с экспертами нашей компании.">
+    
+    <meta property="og:title" content="Команда - Корпоративный Сайт">
+    <meta property="og:description" content="Познакомьтесь с экспертами нашей компании.">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.0/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <nav class="navbar is-fixed-top is-light" role="navigation" aria-label="main navigation">
+        <div class="container">
+            <div class="navbar-brand">
+                <a class="navbar-item" href="index.html">
+                    
+                </a>
+                <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="mainNavbar">
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                </a>
+            </div>
+            <div id="mainNavbar" class="navbar-menu">
+                <div class="navbar-start">
+                    <a class="navbar-item" href="index.html">Главная</a>
+                    <a class="navbar-item" href="about.html">О компании</a>
+                    <a class="navbar-item" href="team.html">Команда</a>
+                    <a class="navbar-item" href="blog.html">Блог/Продукты</a>
+                    <a class="navbar-item" href="contacts.html">Контакты</a>
+                </div>
+                <div class="navbar-end">
+                    <div class="navbar-item">
+                        <div class="buttons">
+                            <a class="button is-primary" href="contacts.html">
+                                <strong>Связаться</strong>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero is-primary">
+        <div class="hero-body">
+            <div class="container">
+                <p class="title is-2">
+                    Наша Команда
+                </p>
+                <p class="subtitle is-4">
+                    Люди, которые делают нашу компанию великой.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="columns is-multiline is-centered">
+
+                    <div class="column is-one-quarter-desktop is-half-tablet">
+                        <div class="card">
+                            <div class="card-image">
+                                <figure class="image is-1by1">
+                                    <img src="https://i.pinimg.com/736x/db/57/19/db571939e5e28f0d0917d1996c883f84.jpg" alt="Фото Анны Ивановой" class="is-rounded" style="padding: 1rem;">
+                                </figure>
+                            </div>
+                            <div class="card-content has-text-centered">
+                                <p class="title is-4">Анна Иванова</p>
+                                <p class="subtitle is-6">CEO / Основатель</p>
+                                <p class="is-size-7">"Веду компанию к новым вершинам."</p>
+                                <button class="button is-link is-outlined is-fullwidth modal-trigger" style="margin-top: 1rem;" data-modal-target="modal-anna">Подробнее</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="column is-one-quarter-desktop is-half-tablet">
+                        <div class="card">
+                            <div class="card-image">
+                                <figure class="image is-1by1">
+                                    <img src="https://i.pinimg.com/736x/d9/b6/1a/d9b61a74e0ca7c64d50d27bb42013b4b.jpg" alt="Фото Петра Смирнова" class="is-rounded" style="padding: 1rem;">
+                                </figure>
+                            </div>
+                            <div class="card-content has-text-centered">
+                                <p class="title is-4">Петр Смирнов</p>
+                                <p class="subtitle is-6">Технический директор (CTO)</p>
+                                <p class="is-size-7">"Инновации в каждом байте."</p>
+                                <button class="button is-link is-outlined is-fullwidth modal-trigger" style="margin-top: 1rem;" data-modal-target="modal-petr">Подробнее</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="column is-one-quarter-desktop is-half-tablet">
+                        <div class="card">
+                            <div class="card-image">
+                                <figure class="image is-1by1">
+                                    <img src="https://i.pinimg.com/736x/71/4a/ac/714aac78ff98745d06fcf25dafffd568.jpg" alt="Фото Марии Кузнецовой" class="is-rounded" style="padding: 1rem;">
+                                </figure>
+                            </div>
+                            <div class="card-content has-text-centered">
+                                <p class="title is-4">Мария Кузнецова</p>
+                                <p class="subtitle is-6">Ведущий дизайнер</p>
+                                <p class="is-size-7">"Создаю красивый и удобный UX."</p>
+                                <button class="button is-link is-outlined is-fullwidth modal-trigger" style="margin-top: 1rem;" data-modal-target="modal-maria">Подробнее</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="column is-one-quarter-desktop is-half-tablet">
+                        <div class="card">
+                            <div class="card-image">
+                                <figure class="image is-1by1">
+                                    <img src="https://i.pinimg.com/1200x/cd/ca/df/cdcadf61ee15685db4056f352f87d126.jpg" alt="Фото Алексея Попова" class="is-rounded" style="padding: 1rem;">
+                                </figure>
+                            </div>
+                            <div class="card-content has-text-centered">
+                                <p class="title is-4">Алексей Попов</p>
+                                <p class="subtitle is-6">Менеджер по маркетингу</p>
+                                <p class="is-size-7">"Рассказываю миру о нас."</p>
+                                <button class="button is-link is-outlined is-fullwidth modal-trigger" style="margin-top: 1rem;" data-modal-target="modal-alexey">Подробнее</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="content has-text-centered">
+                <p>
+                    &copy; 2025 [Название Компании]. Все права защищены.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="modal-anna">
+        <div class="modal-background"></div>
+        <div class="modal-card">
+            <header class="modal-card-head">
+                <p class="modal-card-title">Анна Иванова</p>
+                <button class="delete modal-close-button" aria-label="close"></button>
+            </header>
+            <section class="modal-card-body">
+                <figure class="image is-128x128 is-pulled-left" style="margin-right: 1rem;">
+                    <img src="https://picsum.photos/300/300?random=1" alt="Фото Анны Ивановой" class="is-rounded">
+                </figure>
+                <div class="content">
+                    <p class="subtitle is-6">CEO / Основатель</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean efficitur sit amet massa fringilla egestas. Nullam condimentum luctus turpis.</p>
+                    <p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Morbi reset. Nulla facilisi. Duis fringilla dolor quis nisi volupta.</p>
+                </div>
+            </section>
+            <footer class="modal-card-foot">
+                <button class="button modal-close-button">Закрыть</button>
+            </footer>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-petr">
+        <div class="modal-background"></div>
+        <div class="modal-card">
+            <header class="modal-card-head">
+                <p class="modal-card-title">Петр Смирнов</p>
+                <button class="delete modal-close-button" aria-label="close"></button>
+            </header>
+            <section class="modal-card-body">
+                 <figure class="image is-128x128 is-pulled-left" style="margin-right: 1rem;">
+                    <img src="https://picsum.photos/300/300?random=2" alt="Фото Петра Смирнова" class="is-rounded">
+                </figure>
+                <div class="content">
+                    <p class="subtitle is-6">Технический директор (CTO)</p>
+                    <p>Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet.</p>
+                    <p>Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.</p>
+                </div>
+            </section>
+            <footer class="modal-card-foot">
+                <button class="button modal-close-button">Закрыть</button>
+            </footer>
+        </div>
+    </div>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>
